@@ -4,7 +4,7 @@ COMPND    MOL_ID: 1;
 COMPND   2 MOLECULE: CYTOCHROME C;                                              
 COMPND   3 CHAIN: A, B, C;                                                      
 COMPND   4 SYNONYM: OMCZ NANOWIRE                                               
-SOURCE    MOL_ID: 1;                                                            
+SOURCE    MOL_ID: 1;
 SOURCE   2 ORGANISM_SCIENTIFIC: GEOBACTER SULFURREDUCENS PCA;                   
 SOURCE   3 ORGANISM_TAXID: 243231;                                              
 SOURCE   4 STRAIN: ATCC 51573 / DSM 12127 / PCA;                                
