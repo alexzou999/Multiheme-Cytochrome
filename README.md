@@ -32,5 +32,15 @@ Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **Om
 │   └── conductivity_analysis.png  # Two-panel summary figure
 ├── requirements.txt               # Python dependencies
 └── README.md
+---
 
-Data SourcesAll 3D atomic coordinates were obtained from the RCSB Protein Data Bank:PDB IDProteinRole in Study6EF8OmcS (G. sulfurreducens)Baseline multi-heme nanowire (6 hemes/subunit)8D9MOmcZ (G. sulfurreducens)High-conductivity branched nanowire (8 hemes/subunit)7LQ5OmcZ (G. sulfurreducens PCA)Independent cryo-EM structure for inter-lab variance check7TFSOmcE (G. sulfurreducens)Comparative glycosylated nanowire (4 hemes/subunit)
+## Data Sources
+
+All 3D atomic coordinates were obtained from the [RCSB Protein Data Bank](https://www.rcsb.org/):
+
+| PDB ID | Protein | Role in Study |
+| :--- | :--- | :--- |
+| **6EF8** | OmcS (*G. sulfurreducens*) | Baseline multi-heme nanowire (6 hemes/subunit) |
+| **8D9M** | OmcZ (*G. sulfurreducens*) | High-conductivity branched nanowire (8 hemes/subunit) |
+| **7LQ5** | OmcZ (*G. sulfurreducens* PCA) | Independent cryo-EM structure for inter-lab variance check |
+| **7TFS** | OmcE (*G. sulfurreducens*) | Comparative glycosylated nanowire (4 hemes/subunit) |
