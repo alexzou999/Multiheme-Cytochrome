@@ -4,7 +4,6 @@ Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **Om
 *Nearest-neighbor heme edge-to-edge distances across OmcS, OmcZ, and OmcE. Panel A confirms inter-lab OmcZ consistency (p = 0.550); Panel B shows OmcZ narrows T-stacked spacing compared to OmcS.*
 
 ---
-![Nearest-neighbor heme edge-to-edge distances across OmcS, OmcZ, and OmcE. Panel A confirms inter-lab OmcZ consistency ($p = 0.550$); Panel B shows OmcZ narrows T-stacked spacing compared to OmcS.](Analyze-Conductivity/conductivity_analysis.png)
 
 ## Key Findings
 
