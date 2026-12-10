@@ -1,1 +1,1 @@
-![Graph Description](conductivity_analysis.png)
+![Graph Description](Data-Extraction/conductivity_analysis.png)
