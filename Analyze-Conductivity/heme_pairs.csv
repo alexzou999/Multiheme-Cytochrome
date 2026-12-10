@@ -1,4 +1,4 @@
-pdb_id,protein,chain_1,heme_1,chain_2,heme_2,hop_type,r_fe_A,r_edge_A,stacking_angle_deg,stacking_type,log_k_et
+pdb_id,protein,chain_1,heme_1,chain_2,heme_2,hop_type,r_fe_A,r_edge_A,stacking_angle_deg,stacking_type,log_k_
 6EF8,OmcS,A,501,A,502,intra-chain,9.098,4.119,5.14,parallel,10.519
 6EF8,OmcS,A,501,A,506,intra-chain,11.503,5.991,88.0,T-stacked,9.396
 6EF8,OmcS,A,501,B,505,inter-chain,16.458,11.351,85.74,T-stacked,6.179
