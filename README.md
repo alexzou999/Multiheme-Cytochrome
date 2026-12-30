@@ -1,4 +1,4 @@
-Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. Using classical **Design of Experiments (DoE)** and **Statistical Process Control (SPC)**—without machine learning—this project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge spacing ($r_{\text{edge}}$), the primary geometric driver of electron hopping rates.
+Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. This project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge spacing ($r_{\text{edge}}$), the primary geometric driver of electron hopping rates.
 
 ![Nearest-neighbor heme spacing and DoE interaction plot](Analyze-Conductivity/conductivity_analysis.png)
 *Nearest-neighbor heme edge-to-edge distances across OmcS, OmcZ, and OmcE. Panel A confirms inter-lab OmcZ consistency (p = 0.550); Panel B shows OmcZ narrows T-stacked spacing compared to OmcS.*
@@ -7,7 +7,7 @@ Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **Om
 
 ## Key Findings
 
-* **Inter-Lab Reproducibility (Gage R&R Proxy):** Comparing two independent cryo-EM reconstructions of OmcZ (`8D9M` vs. `7LQ5`) shows no statistically significant difference in mean nearest-neighbor spacing (4.797 Å vs. 4.620 Å; one-way ANOVA *F* = 0.365, *p* = 0.5504) or variance (Levene's *W* = 1.563, *p* = 0.2215), validating measurement consistency across labs.
+* **Inter-Lab Reproducibility:** Comparing two independent cryo-EM reconstructions of OmcZ (`8D9M` vs. `7LQ5`) shows no statistically significant difference in mean nearest-neighbor spacing (4.797 Å vs. 4.620 Å; one-way ANOVA *F* = 0.365, *p* = 0.5504) or variance (Levene's *W* = 1.563, *p* = 0.2215), validating measurement consistency across labs.
 * **Geometric DoE (74 Nearest-Neighbor Hops, $r_{\text{edge}} \le 7.0\text{ Å}$):** A two-factor OLS model (`r_edge ~ protein * stacking_type`) explains **93.3%** of the variance in heme spacing ($R^2 = 0.933$, Adjusted $R^2 = 0.926$, $F = 131.2$, $p = 3.36 \times 10^{-36}$):
   * **Stacking Geometry** is the dominant factor ($F = 779.83$, $p = 2.83 \times 10^{-38}$).
   * **Protein × Stacking Interaction** is highly significant ($F = 20.80$, $p = 1.34 \times 10^{-9}$).
