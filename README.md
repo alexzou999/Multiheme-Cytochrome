@@ -1,6 +1,6 @@
 # Multi-Heme Cytochrome Nanowire Geometry Analysis
 
-Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. Using classical two-way factorial ANOVA and stratified inter-lab variance testing in Python—without machine learning—this project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge porphyrin spacing ($r_{\text{edge}}$), a primary geometric driver of electron hopping rates.
+Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. Using classical two-way factorial ANOVA and stratified inter-lab variance testing in Pytho, this project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge porphyrin spacing ($r_{\text{edge}}$), a primary geometric driver of electron hopping rates.
 
 ![Nearest-neighbor heme spacing and factorial interaction plot](Analyze-Conductivity/conductivity_analysis.png)
 
