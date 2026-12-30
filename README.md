@@ -1,4 +1,4 @@
-Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. This project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge spacing ($r_{\text{edge}}$), the primary geometric driver of electron hopping rates.
+Statistical analysis of multi-heme cytochrome cryo-EM structures (**OmcS**, **OmcZ**, and **OmcE**) from *Geobacter sulfurreducens*. Using two-way factorial analysis (ANOVA) and inter-lab variance testing, this project quantifies how heme stacking geometry and protein architecture control nearest-neighbor edge-to-edge spacing ($r_{\text{edge}}$), the primary geometric driver of electron hopping rates.
 
 ![Nearest-neighbor heme spacing and DoE interaction plot](Analyze-Conductivity/conductivity_analysis.png)
 *Nearest-neighbor heme edge-to-edge distances across OmcS, OmcZ, and OmcE. Panel A confirms inter-lab OmcZ consistency (p = 0.550); Panel B shows OmcZ narrows T-stacked spacing compared to OmcS.*
